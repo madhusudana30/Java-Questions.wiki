@@ -1,6 +1,6 @@
 Welcome to the Java-Questions wiki!
 
-What is output of below program?
+What is the output of below program?
 
 public class Item{
 private String value;
